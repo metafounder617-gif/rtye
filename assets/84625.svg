@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="198" height="3" viewBox="0 0 198 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="dots">
+<line id="dot" x1="1.5" y1="1.5" x2="28.5" y2="1.5" stroke-width="3" stroke-linecap="round" stroke="#424551"/>
+<line id="dot_2" x1="43.5" y1="1.5" x2="70.5" y2="1.5" stroke-width="3" stroke-linecap="round" stroke="#B3B7BC"/>
+<line id="dot_3" x1="85.5" y1="1.5" x2="112.5" y2="1.5" stroke-width="3" stroke-linecap="round" stroke="#B3B7BC"/>
+<line id="dot_4" x1="127.5" y1="1.5" x2="154.5" y2="1.5" stroke-width="3" stroke-linecap="round" stroke="#B3B7BC"/>
+<line id="dot_5" x1="169.5" y1="1.5" x2="196.5" y2="1.5" stroke-width="3" stroke-linecap="round" stroke="#B3B7BC"/>
+</g>
+</svg>
